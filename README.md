@@ -6,14 +6,6 @@ Instead of bouncing between Netflix, Google, IMDb, and Reddit to find something 
 
 > "Something like Breaking Bad but shorter" → StreamPick gives you specific picks with reasons.
 
----
-
-## Demo
-
-[Watch the demo video](#) ← replace with your actual demo link
-
----
-
 ## Features
 
 - **Personalized home feed** — recommendations based on selected genres and thumbs up/down rating history
@@ -25,8 +17,6 @@ Instead of bouncing between Netflix, Google, IMDb, and Reddit to find something 
 - **Watchlist** — save titles across sessions
 - **Onboarding flow** — genre selection and title preference seeding for new users
 - **Per-user personalization** — Firebase Auth with isolated preferences, watchlist, and rating history per account
-
----
 
 ## Tech Stack
 
@@ -42,8 +32,6 @@ Instead of bouncing between Netflix, Google, IMDb, and Reddit to find something 
 | Build | EAS Build |
 | Editor | VS Code |
 
----
-
 ## AI Integration
 
 Two features powered by Claude Haiku (`claude-haiku-4-5-20251001`):
@@ -58,7 +46,6 @@ Two features powered by Claude Haiku (`claude-haiku-4-5-20251001`):
 - Generated per-title based on real IMDb rating, genre, plot, director, and cast data
 - Rendered as styled review cards with source attribution
 
----
 
 ## Project Structure
 
@@ -77,8 +64,6 @@ StreamPick/
 ├── assets/
 └── app.json
 ```
-
----
 
 ## Setup
 
@@ -101,8 +86,6 @@ EXPO_PUBLIC_FIREBASE_APP_ID=your_app_id
 4. Run `npx expo start`
 5. Press `i` for iOS simulator or `a` for Android
 
----
-
 ## APIs Used
 
 - [TMDB API](https://www.themoviedb.org/documentation/api) — movie and TV discovery, genre filtering, search, trending
@@ -111,13 +94,11 @@ EXPO_PUBLIC_FIREBASE_APP_ID=your_app_id
 
 > This product uses the TMDB API but is not endorsed or certified by TMDB.
 
----
 
 ## Status
 
 Currently in final testing. Android build complete via EAS Build. Submitting to Google Play Store.
 
----
 
 ## Author
 
